@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1142,
+  "structure": "umbrella",
+  "slug": "mytoowoomba-154",
+  "project": "business-directory-toowoomba-diy-vs-professional-849c3f68e52115",
+  "parent_t1_ref": "mytoowoomba-015",
+  "node_role": "buffer",
+  "money_target": "mytoowoomba.com.au",
+  "primary_kw": "business directory toowoomba diy vs professional",
+  "intended_url": "https://aumedia.neocities.org/business-directory-toowoomba-diy-vs-professional-849c3f68e52115/",
+  "tier": "T2",
+  "writeback_nonce": "3a92b65e0946e5b4",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/business-directory-toowoomba-015/",
+      "anchor": "this guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
